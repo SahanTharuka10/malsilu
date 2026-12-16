@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Malsilu Flora · Handcrafted Flowers · Kiribathgoda, Sri Lanka</title>
+<meta name="description" content="Malsilu Flora – handcrafted bouquets and wedding flowers in Kiribathgoda, Sri Lanka. Browse 120+ bouquets, chat on WhatsApp or find us on the map.">
+<meta name="theme-color" content="#2a0f20">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="Malsilu Flora · Handcrafted Flowers">
+<meta property="og:description" content="Wedding & gift bouquets in Kiribathgoda. Browse 120+ bouquets and order on WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://malsilu.vercel.app/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>
+@font-face{font-family:PF;font-weight:600;font-display:swap;src:url(assets/fonts/playfair-display-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:PF;font-weight:700;font-display:swap;src:url(assets/fonts/playfair-display-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:PP;font-weight:400;font-display:swap;src:url(assets/fonts/poppins-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:PP;font-weight:500;font-display:swap;src:url(assets/fonts/poppins-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:PP;font-weight:600;font-display:swap;src:url(assets/fonts/poppins-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:GV;font-weight:400;font-display:swap;src:url(assets/fonts/great-vibes-latin-400-normal.woff2) format("woff2")}
+
+:root{
+  --plum:#6E2A4F; --plum-d:#2a0f20; --plum-m:#4a1a36; --gold:#c9a45e; --gold-l:#f3dca0; --gold-d:#9c7633;
+  --cream:#fbf5ec; --ink:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  min-height:100svh;font-family:PP,system-ui,sans-serif;color:var(--ink);overflow-x:hidden;
+  background:
+    radial-gradient(900px 600px at 15% -10%,rgba(201,164,94,.20),transparent 60%),
+    radial-gradient(800px 700px at 100% 10%,rgba(168,63,117,.35),transparent 60%),
+    radial-gradient(900px 800px at 50% 120%,rgba(110,42,79,.9),transparent 60%),
+    linear-gradient(180deg,#2a0f20 0%,#3a1429 45%,#2a0f20 100%);
+  background-attachment:fixed;
+}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.05;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+main{position:relative;z-index:2;width:min(100%,520px);margin:0 auto;padding:max(34px,env(safe-area-inset-top)) 20px max(30px,env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center}
+
+/* ---------- hero ---------- */
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:26px}
+.medal{position:relative;width:176px;height:176px;margin-bottom:22px;perspective:700px}
+.medal .ring{position:absolute;inset:-9px;border-radius:50%;
+  background:conic-gradient(from 0deg,var(--gold-d),var(--gold-l),var(--gold),#fff3c8,var(--gold-d),var(--gold-l),var(--gold-d));
+  animation:spin 9s linear infinite;filter:blur(.2px);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2.5px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2.5px))}
+.medal .halo{position:absolute;inset:-46px;border-radius:50%;background:radial-gradient(closest-side,rgba(243,220,160,.45),rgba(243,220,160,0) 70%);animation:breathe 4.5s ease-in-out infinite}
+.medal .disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 35% 25%,#fff,#fbf1e2 70%);box-shadow:0 18px 50px rgba(0,0,0,.45),inset 0 -6px 14px rgba(110,42,79,.12);display:grid;place-items:center;transform-style:preserve-3d;transition:transform .15s ease-out;animation:float 6s ease-in-out infinite}
+.medal img{width:86%;height:86%;object-fit:contain}
+.name{font-family:PF,serif;font-weight:700;font-size:clamp(34px,9.5vw,44px);letter-spacing:.01em;line-height:1.05;
+  background:linear-gradient(180deg,#fff7e0,#f3dca0 45%,#c9a45e);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 10px rgba(0,0,0,.35))}
+.tag{font-family:GV,cursive;font-size:clamp(28px,8vw,34px);color:var(--gold-l);margin-top:4px;line-height:1.2;text-shadow:0 2px 14px rgba(201,164,94,.35)}
+.since{margin-top:10px;font-size:11.5px;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.72);font-weight:500}
+.since b{color:var(--gold-l);font-weight:600}
+.divider{display:flex;align-items:center;gap:12px;margin:18px 0 0;width:210px}
+.divider i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.divider span{width:7px;height:7px;transform:rotate(45deg);background:var(--gold-l);box-shadow:0 0 12px var(--gold)}
+
+/* ---------- buttons ---------- */
+.links{width:100%;display:flex;flex-direction:column;gap:13px}
+.btn{position:relative;display:flex;align-items:center;gap:15px;width:100%;padding:15px 18px;border-radius:20px;text-decoration:none;color:#fff;overflow:hidden;isolation:isolate;
+  background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.05));
+  border:1px solid rgba(243,220,160,.28);
+  box-shadow:0 10px 30px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.18);
+  -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+  transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s,background .25s}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .3s;background:linear-gradient(120deg,rgba(243,220,160,.20),rgba(243,220,160,0) 60%)}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;z-index:-1;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.28),transparent);transition:left .7s ease}
+@media(hover:hover){
+  .btn:hover{transform:translateY(-3px);border-color:rgba(243,220,160,.7);box-shadow:0 18px 38px rgba(0,0,0,.38),0 0 0 1px rgba(243,220,160,.18)}
+  .btn:hover::before{opacity:1} .btn:hover::after{left:130%}
+  .btn:hover .arr{transform:translateX(4px);opacity:1}
+}
+.btn:active{transform:scale(.98)}
+.ico{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#fff6df,#f0d9a4);color:var(--plum);box-shadow:0 6px 14px rgba(0,0,0,.25),inset 0 -2px 4px rgba(156,118,51,.25)}
+.ico svg{width:23px;height:23px}
+.txt{flex:1;min-width:0;text-align:left}
+.txt b{display:block;font-weight:600;font-size:16px;letter-spacing:.01em}
+.txt small{display:block;margin-top:2px;font-size:12.5px;color:rgba(255,255,255,.68);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.arr{flex:none;width:20px;height:20px;opacity:.55;transition:.25s;color:var(--gold-l)}
+
+/* primary whatsapp */
+.btn.primary{padding:17px 18px;border:1px solid rgba(255,238,180,.85);
+  background:linear-gradient(135deg,#f6e3a8 0%,#d9b468 45%,#b88b3d 100%);color:#3a1429;
+  box-shadow:0 16px 40px rgba(201,164,94,.35),0 6px 14px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.7)}
+.btn.primary .ico{background:linear-gradient(145deg,#2fe27a,#1aa954);color:#fff;box-shadow:0 6px 16px rgba(26,169,84,.5)}
+.btn.primary .txt b{font-size:17.5px}
+.btn.primary .txt small{color:rgba(58,20,41,.75)}
+.btn.primary .arr{color:#3a1429;opacity:.8}
+.btn.primary::before{background:linear-gradient(120deg,rgba(255,255,255,.4),transparent 60%)}
+.btn.primary .pulse{position:absolute;inset:0;border-radius:inherit;z-index:-1;animation:pulse 2.8s ease-out infinite;box-shadow:0 0 0 0 rgba(243,220,160,.55)}
+.btn.primary::after{animation:sweep 4.5s ease-in-out infinite 1.5s;left:-60%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent)}
+
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.mini{flex-direction:column;gap:10px;padding:18px 8px 15px;text-align:center}
+.mini .txt{text-align:center;flex:none}
+.mini .txt b{font-size:14.5px}
+.mini .txt small{display:none}
+.mini .ico{width:50px;height:50px;border-radius:16px}
+.mini .ico svg{width:25px;height:25px}
+
+.callrow{margin-top:20px;text-align:center}
+.call{display:inline-flex;align-items:center;gap:10px;color:var(--gold-l);text-decoration:none;font-weight:500;font-size:15px;letter-spacing:.04em;padding:10px 18px;border-radius:999px;border:1px solid rgba(243,220,160,.25);background:rgba(255,255,255,.05);transition:.25s}
+.call svg{width:17px;height:17px}
+@media(hover:hover){.call:hover{background:rgba(243,220,160,.12);border-color:rgba(243,220,160,.6)}}
+footer{margin-top:26px;text-align:center;font-size:12px;color:rgba(255,255,255,.5);letter-spacing:.04em;line-height:1.7}
+footer em{font-family:GV,cursive;font-style:normal;font-size:20px;color:var(--gold-l);letter-spacing:0;display:block;margin-bottom:2px}
+
+/* ---------- entrance ---------- */
+.rise{opacity:0;transform:translateY(22px);animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes rise{to{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@keyframes breathe{0%,100%{opacity:.7;transform:scale(.96)}50%{opacity:1;transform:scale(1.05)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(243,220,160,.55)}70%,100%{box-shadow:0 0 0 20px rgba(243,220,160,0)}}
+@keyframes sweep{0%,55%{left:-60%}100%{left:140%}}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .rise{opacity:1;transform:none}
+}
+@media(min-width:700px){main{padding-top:56px}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<main>
+  <section class="hero">
+    <div class="medal rise" style="--d:60" id="medal">
+      <div class="halo"></div><div class="ring"></div>
+      <div class="disc"><img src="assets/logo.png" alt="Malsilu Flora logo" width="152" height="152"></div>
+    </div>
+    <h1 class="name rise" style="--d:220">Malsilu Flora</h1>
+    <p class="tag rise" style="--d:330">Flowers for Every Moment</p>
+    <p class="since rise" style="--d:430">Handcrafted since <b>2007</b></p>
+    <div class="divider rise" style="--d:520"><i></i><span></span><i></i></div>
+  </section>
+
+  <nav class="links" aria-label="Malsilu Flora links">
+    <!-- PRIMARY: WhatsApp -->
+    <a class="btn primary rise" style="--d:620" href="https://wa.me/message/7PT6I47A3CBFA1" target="_blank" rel="noopener" data-k="whatsapp">
+      <span class="pulse"></span>
+      <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.3-.15-1.263-.465-2.403-1.485-.888-.795-1.484-1.77-1.66-2.07-.174-.3-.019-.465.13-.615.136-.135.301-.345.451-.523.146-.181.194-.301.297-.496.1-.21.049-.375-.025-.524-.075-.15-.672-1.62-.922-2.206-.24-.584-.487-.51-.672-.51-.172-.015-.371-.015-.571-.015-.2 0-.523.074-.797.359-.273.3-1.045 1.02-1.045 2.475s1.07 2.865 1.219 3.075c.149.18 2.095 3.195 5.076 4.483.709.3 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
+      <span class="txt"><b>Order on WhatsApp</b><small>Chat with us · Quick replies</small></span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <!-- Website -->
+    <a class="btn rise" style="--d:720" href="https://malsiluflora.vercel.app" target="_blank" rel="noopener" data-k="website">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 3 4.2 6.2 4.2 9.5s-1.4 6.500-4.200 9.500c-2.800-3-4.200-6.200-4.200-9.500s1.400-6.500 4.200-9.500z"/></svg></span>
+      <span class="txt"><b>Our Website</b><small>Browse 120+ fresh flower bouquets</small></span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <!-- Location -->
+    <a class="btn rise" style="--d:810" href="https://www.google.com/maps/search/?api=1&query=Malsilu+Flora+Kiribathgoda" target="_blank" rel="noopener" data-k="location">
+      <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.500s7-6.200 7-11.700A7 7 0 005 9.800c0 5.500 7 11.700 7 11.700z"/><circle cx="12" cy="9.800" r="2.600"/></svg></span>
+      <span class="txt"><b>Find Us</b><small>Kiribathgoda, Sri Lanka · Open in Maps</small></span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <!-- Socials -->
+    <div class="row rise" style="--d:900">
+      <a class="btn mini" href="#" target="_blank" rel="noopener" data-k="facebook" aria-label="Facebook">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 22v-8.200h2.800l.5-3.400h-3.300V8.200c0-1 .4-1.800 1.900-1.800h1.500V3.400c-.3 0-1.200-.2-2.300-.2-2.700 0-4.400 1.600-4.400 4.500v2.700H7.400v3.400h2.800V22h3.300z"/></svg></span>
+        <span class="txt"><b>Facebook</b></span>
+      </a>
+      <a class="btn mini" href="#" target="_blank" rel="noopener" data-k="instagram" aria-label="Instagram">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.200" cy="6.800" r="1.100" fill="currentColor" stroke="none"/></svg></span>
+        <span class="txt"><b>Instagram</b></span>
+      </a>
+      <a class="btn mini" href="#" target="_blank" rel="noopener" data-k="tiktok" aria-label="TikTok">
+        <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.600 2h-3.200v12.600a2.700 2.700 0 11-2.700-2.700c.3 0 .6 0 .8.1V8.700a6 6 0 00-.8-.1 5.900 5.900 0 105.900 5.900V8.800a7.300 7.300 0 004.200 1.300V6.900a4.200 4.200 0 01-4.200-4.900z"/></svg></span>
+        <span class="txt"><b>TikTok</b></span>
+      </a>
+    </div>
+  </nav>
+
+  <div class="callrow rise" style="--d:1000">
+    <a class="call" href="tel:+94758596506"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.900v3a2 2 0 01-2.200 2 19.800 19.800 0 01-8.600-3.100 19.500 19.500 0 01-6-6A19.800 19.800 0 012.100 4.200 2 2 0 014.100 2h3a2 2 0 012 1.700c.1 1 .4 1.900.7 2.800a2 2 0 01-.5 2.100L8.100 9.900a16 16 0 006 6l1.300-1.300a2 2 0 012.100-.4c.9.300 1.800.6 2.800.7a2 2 0 011.700 2z"/></svg>+94 75 859 6506</a>
+  </div>
+
+  <footer class="rise" style="--d:1100">
+    <em>With love</em>
+    © <span id="yr">2026</span> Malsilu Flora · Kiribathgoda, Sri Lanka
+  </footer>
+</main>
+
+<script>
+/* ---- links config: set the three social URLs here ---- */
+const LINKS = {
+  facebook:  "https://t.qrjp.net/3tgav",
+  instagram: "https://www.google.com/search?q=Malsilu+Flora+Kiribathgoda+instagram",   // TEMP search link -> replace with https://www.instagram.com/yourhandle
+  tiktok:    "https://www.tiktok.com/search?q=Malsilu%20Flora"    // TEMP search link -> replace with https://www.tiktok.com/@yourhandle
+};
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.querySelectorAll('a[data-k]').forEach(a=>{
+  const u = LINKS[a.dataset.k];
+  if (u) a.href = u;
+  else if (a.getAttribute('href') === '#') { a.removeAttribute('target'); a.addEventListener('click',e=>e.preventDefault()); }
+});
+
+/* ---- logo tilt ---- */
+(function(){
+  const m=document.getElementById('medal'), d=m.querySelector('.disc');
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  addEventListener('pointermove',e=>{
+    const r=m.getBoundingClientRect(), x=(e.clientX-(r.left+r.width/2))/innerWidth, y=(e.clientY-(r.top+r.height/2))/innerHeight;
+    d.style.transform=`rotateY(${x*22}deg) rotateX(${-y*22}deg)`;
+  },{passive:true});
+})();
+
+/* ---- falling petals + gold sparkle canvas ---- */
+(function(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  if(location.search.includes('nofx')) return;
+  const c=document.getElementById('fx'), g=c.getContext('2d'); let W,H,dpr;
+  const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=c.width=innerWidth*dpr;H=c.height=innerHeight*dpr;};
+  size(); addEventListener('resize',size);
+  const R=(a,b)=>a+Math.random()*(b-a);
+  const cols=[['#ffd1e3','#f08fb6'],['#ffe9f1','#e7a1bf'],['#f7e2a8','#c9a45e'],['#ffc2d8','#d9628f']];
+  const petals=Array.from({length:(innerWidth<600?16:30)},()=>mk(true));
+  const dust=Array.from({length:(innerWidth<600?34:70)},()=>({x:R(0,1),y:R(0,1),r:R(.6,2),p:R(0,6.3),s:R(.6,1.8)}));
+  function mk(init){return{x:R(0,1),y:init?R(-.1,1):-.1,s:R(10,24),v:R(.025,.07),sw:R(.3,1.1),ph:R(0,6.3),rot:R(0,6.3),vr:R(-.8,.8),c:cols[(Math.random()*cols.length)|0],a:R(.28,.65)}}
+  function petal(p,t){
+    const x=(p.x+Math.sin(t*p.sw+p.ph)*.04)*W, y=p.y*H, s=p.s*dpr;
+    g.save(); g.translate(x,y); g.rotate(p.rot+Math.sin(t*p.sw*1.3+p.ph)*.6); g.scale(1,.6+.4*Math.abs(Math.cos(t*p.sw+p.ph)));
+    const gr=g.createLinearGradient(0,-s,0,s); gr.addColorStop(0,p.c[0]); gr.addColorStop(1,p.c[1]);
+    g.globalAlpha=p.a; g.fillStyle=gr; g.beginPath(); g.moveTo(0,-s); g.bezierCurveTo(s*.9,-s*.5,s*.8,s*.7,0,s); g.bezierCurveTo(-s*.8,s*.7,-s*.9,-s*.5,0,-s); g.fill(); g.restore();
+  }
+  let last=performance.now(),run=true; document.addEventListener('visibilitychange',()=>{run=!document.hidden; if(run){last=performance.now();requestAnimationFrame(loop)}});
+  function loop(now){ if(!run) return; const dt=Math.min(.05,(now-last)/1000); last=now; const t=now/1000;
+    g.clearRect(0,0,W,H);
+    for(const d of dust){ const tw=.5+.5*Math.sin(t*d.s+d.p); g.globalAlpha=.15+.6*tw; g.fillStyle='#f6e3a8'; g.beginPath(); g.arc(d.x*W,d.y*H,d.r*dpr*(.7+tw*.6),0,6.283); g.fill(); }
+    for(let i=0;i<petals.length;i++){ const p=petals[i]; p.y+=p.v*dt; p.rot+=p.vr*dt; if(p.y>1.1) petals[i]=mk(false); else petal(p,t); }
+    requestAnimationFrame(loop);
+  }
+  requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>
